@@ -1,3 +1,4 @@
+
 ---
 layout: essay
 type: essay
@@ -10,7 +11,7 @@ labels:
   - Learning
 ---
 
-<img class="img-fluid" src="../img/ai-cover.jpg" alt="AI and software engineering">
+<img class="img-fluid rounded mx-auto d-block" src="../img/ai-cover.jpg" alt="AI and software engineering" style="width: 50%;">
 
 ## I. Introduction
 
@@ -224,4 +225,4 @@ Ultimately, I do not think the goal of using AI should be to avoid learning how 
 
 ## Use of AI
 
-ChatGPT was used to help organize my personal reflections, improve grammar, and structure this essay according to the assignment guidelines. The experiences, opinions, and perspectives discussed throughout this essay are based on my own experiences in ICS 314. Example prompts have been paraphrased to reflect how I used AI throughout the semester.
+ChatGPT was used to help improve grammar and structure this essay. The experiences, opinions, and perspectives discussed throughout this essay are based on my own experiences in ICS 314.
