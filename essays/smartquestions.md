@@ -3,7 +3,7 @@ layout: essay
 type: essay
 title: "Asking Questions the Smart Way"
 date: 2026-09-10
-published: true
+published: false
 labels:
   - Software Engineering
   - Communication
