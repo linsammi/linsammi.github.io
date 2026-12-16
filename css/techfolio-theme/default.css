@@ -3,7 +3,6 @@
 /* Use Open Sans as the default sans serif font. */
 @import url("https://fonts.googleapis.com/css?family=Open+Sans:300,400,500,700|Source+Code+Pro:300,400,500,700");
 
-/* Bootstrap theme variables */
 :root {
   --bs-font-sans-serif: "Open Sans", sans-serif;
   --bs-link-color: var(--bs-blue);
@@ -49,11 +48,12 @@ a {
   border-top: none;
 }
 
-/* Square UH Lost & Found project cover */
+/* Match Lost & Found cover to other project thumbnails */
 .card img[src*="lost-and-found-home.png"] {
-  width: 100% !important;
-  height: auto !important;
-  aspect-ratio: 1 / 1;
+  width: 225px !important;
+  height: 225px !important;
+  max-width: 100%;
   object-fit: cover;
   object-position: center;
 }
+
