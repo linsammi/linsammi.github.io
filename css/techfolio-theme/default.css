@@ -48,3 +48,11 @@ a {
   background-color: var(--bs-white);
   border-top: none;
 }
+/* Square UH Lost & Found project cover */
+.card img[src*="lost-and-found-home.png"] {
+  width: 225px;
+  height: 225px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
