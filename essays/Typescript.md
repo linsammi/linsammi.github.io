@@ -3,7 +3,7 @@ layout: essay
 type: essay
 title: "Learning to Think Faster, Not Just Code Faster"
 date: 2026-09-10
-published: true
+published: false
 labels:
   - TypeScript
   - Software Engineering
