@@ -1,15 +1,15 @@
 {
   "basics": {
     "name": "Sammie Lin",
-    "label": "Computer Engineering Student",
+    "label": "Computer Engineering | Incoming Radar Systems Engineer",
     "picture": "https://github.com/linsammi.png",
     "email": "linsammi@hawaii.edu",
-    "phone": "808-383-3227",
+    "phone": "",
     "website": "https://linsammi.github.io",
-    "summary": "I am studying for a B.S. in Computer Engineering at the University of Hawaii. I expect to graduate in Fall, 2026.",
+    "summary": "I am a computer engineering student at the University of Hawaii at Manoa, graduating in December 2026. My interests include radar systems, embedded systems, signal processing, artificial intelligence, and hardware integration. I enjoy working on multidisciplinary engineering projects that connect software with physical systems. Following graduation, I will begin my career as a radar systems engineer in Los Angeles, California.",
     "location": {
       "address": "",
-      "postalCode": "96817",
+      "postalCode": "",
       "city": "Honolulu",
       "countryCode": "USA",
       "region": "Hawaii"
@@ -29,47 +29,90 @@
   },
   "interests": [
     {
-      "name": "Drone Technologies"
+      "name": "Radar Systems"
     },
     {
-      "name": "AI Development"
+      "name": "Embedded Systems"
     },
     {
-      "name": "Biomedical Devices"
+      "name": "Digital Signal Processing"
     },
     {
-      "name": "Robotics Engineering"
+      "name": "Artificial Intelligence"
+    },
+    {
+      "name": "Robotics and Autonomous Systems"
+    },
+    {
+      "name": "Biomedical Technologies"
     }
   ],
   "skills": [
     {
-      "name": "Hardware & Drone Systems",
+      "name": "Electrical and Hardware Systems",
       "keywords": [
-        "Drone Technology",
         "Hardware Integration",
         "Power Systems",
         "Battery Systems",
-        "Microcontrollers"
+        "Circuit Prototyping",
+        "Drone Technologies"
       ]
     },
     {
-      "name": "Embedded Systems & Sensors",
+      "name": "Embedded Systems and Robotics",
       "keywords": [
-        "Arduino",
+        "Arduino Nano ESP32",
+        "CircuitPython",
+        "Microcontrollers",
         "Sensor Integration",
-        "Analog & Digital I/O",
-        "Breadboard Prototyping"
+        "Sensor Calibration",
+        "Analog and Digital I/O",
+        "Hardware Troubleshooting"
       ]
     },
     {
-      "name": "Programming",
+      "name": "Signal Processing",
+      "keywords": [
+        "Fast Fourier Transform (FFT)",
+        "Audio Sampling",
+        "Frequency Analysis",
+        "Digital Signal Processing Fundamentals"
+      ]
+    },
+    {
+      "name": "Programming Languages",
       "keywords": [
         "C",
         "C++",
+        "Python",
         "Java",
         "JavaScript",
         "TypeScript",
         "Assembly"
+      ]
+    },
+    {
+      "name": "Software Engineering and Web Development",
+      "keywords": [
+        "Next.js",
+        "React",
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "Prisma",
+        "Responsive Web Design",
+        "Software Testing",
+        "Agile Project Management"
+      ]
+    },
+    {
+      "name": "Artificial Intelligence",
+      "keywords": [
+        "Large Language Models",
+        "Prompt Engineering",
+        "AI Safety",
+        "AI Red Teaming",
+        "Prompt Injection Evaluation"
       ]
     },
     {
@@ -79,17 +122,79 @@
         "GitHub",
         "Linux",
         "macOS",
-        "VS Code"
+        "VS Code",
+        "ESLint",
+        "Vercel",
+        "Playwright"
       ]
     }
   ],
   "education": [
     {
-      "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Computer Engineering (expected Fall, 2026)",
-      "studyType": "B.S.",
+      "institution": "University of Hawaii at Manoa",
+      "area": "Computer Engineering",
+      "studyType": "Bachelor of Science",
       "startDate": "2022-08-22",
-      "endDate": "Present"
+      "endDate": "2026-12",
+      "summary": "Expected graduation: December 2026."
+    }
+  ],
+  "work": [
+    {
+      "company": "Aritzia",
+      "position": "Style Specialist",
+      "website": "https://www.aritzia.com",
+      "startDate": "2025-11-18",
+      "endDate": "Present",
+      "summary": "Deliver personalized styling experiences, build client relationships, and drive sales performance in a fast-paced retail environment.",
+      "highlights": [
+        "Provide personalized styling recommendations based on client preferences and needs.",
+        "Drive sales performance through product expertise and client relationship management.",
+        "Collaborate with team members to deliver exceptional client experiences.",
+        "Demonstrate strong communication, adaptability, and problem-solving skills."
+      ]
+    },
+    {
+      "company": "Pandora",
+      "position": "Sales Associate",
+      "website": "https://www.pandora.net",
+      "summary": "Delivered personalized customer service and contributed to store sales performance.",
+      "highlights": [
+        "Recognized as a top-performing sales associate.",
+        "Developed customer relationships through personalized product recommendations.",
+        "Strengthened communication, problem-solving, and teamwork skills."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "UH Drone Technologies",
+      "position": "Power and Propulsion Team Member",
+      "summary": "Contributed to the development of a prototype autonomous drone through electrical system design, mass budgeting, and hardware integration.",
+      "highlights": [
+        "Contributed to battery and power-system design.",
+        "Gained exposure to radar, LiDAR, infrared, and electromagnetic induction sensing technologies.",
+        "Supported recruitment, events, team coordination, and documentation.",
+        "Collaborated with a multidisciplinary engineering team."
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "Mandarin",
+      "fluency": "Proficient"
+    },
+    {
+      "language": "Cantonese",
+      "fluency": "Proficient"
+    },
+    {
+      "language": "Japanese",
+      "fluency": "Conversational"
     }
   ]
 }
